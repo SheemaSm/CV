@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheema Al-Masoud | CIS Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="cv-container">
+        <header>
+            <h1>Sheema Saad Al-Masoud</h1>
+            <p>Future CIS Professional & Web Developer.</p>
+        </header>
+
+        <section class="info-section">
+            <h2>Personal Profile :</h2>
+            <p>I thrive on solving complex logic problems through code and am eager to apply my technical skills to create efficient, real-world digital solutions.</p>
+        </section>
+
+        <section class="info-section">
+    <h2>Education :</h2>
+    <p><strong>Bachelor of Computer Information Systems.</strong></p>
+    <p><strong>Shaqra University</strong> | 2023 – Present.</p>
+    <p>Key Coursework : Web Programming (CSC 304), Data Structures, and Systems Analysis.</p>
+</section>
+
+        <section class="info-section">
+            <h2 class="clickable-header" onclick="toggleDisplay('certs-list')">Professional Certifications▾ </h2>
+            <div id="certs-list" class="hidden-content">
+                <ul>
+                    <li><strong>IBM:</strong> Cybersecurity Professional Certificate.</li>
+                    <li><strong>Oracle Academy:</strong> Database Design and Programming with SQL.</li>
+                    <li><strong>Cisco Networking Academy:</strong> PCAP: Programming Essentials in Python.</li>
+                    <li><strong>Tuwaiq Academy:</strong> UI/UX Design Fundamentals.</li>
+                </ul>
+            </div>
+        </section>
+        <section class="info-section">
+            <h2 class="clickable-header" onclick="toggleDisplay('exp-list')">Experience & Projects▾ </h2>
+            <div id="exp-list" class="hidden-content">
+                <p><strong>SUBus System:</strong> Developed a technical solution for bus tracking and management.</p>
+                <p><strong>Attendly System:</strong> Created an automated attendance tracker using QR codes and location verification.</p>
+                <p><strong>Sharek App:</strong> Conducted system analysis and UI design for a community platform.</p>
+                <p><strong>Web Portfolio:</strong> Built a responsive CV using HTML, CSS, and JS (Current Project).</p>
+            </div>
+        </section>
+
+        <section class="info-section">
+    <h2>Technical Skills :</h2>
+    <ul>
+        <li>Programming: Python, JavaScript, SQL.</li>
+        <li>Design: UI/UX Design, HTML5, CSS3.</li>
+        <li>Security: Cybersecurity Fundamentals.</li>
+    </ul>
+</section>
+
+        <div class="interactive-area">
+            <button onclick="changeTheme()">Switch Dark / Light Mode</button>
+            <p id="status-msg"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created by Sheema Al-Masoud &copy; 2026</p>
+    </footer>
+
+    <script>
+        function toggleDisplay(elementId) {
+            var element = document.getElementById(elementId);
+            if (element.style.display === "block") {
+                element.style.display = "none";
+            } else {
+                element.style.display = "block";
+            }
+        }
+
+        function changeTheme() {
+            document.body.classList.toggle("dark-mode");var status = document.getElementById("status-msg");
+
+            if (document.body.classList.contains("dark-mode")) {
+                status.innerHTML = "Dark Mode Activated";
+            } else {
+                status.innerHTML = "Light Mode Activated";
+            }
+        }
+    </script>
+</body>
+</html>
